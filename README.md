@@ -1,6 +1,8 @@
 # Catching made-up answers in legal contract RAG
 
-AI agents now act on people's behalf. Meta's Muse, for example, launched in the US in September 2026, fills out forms and makes purchases for its users. Systems like this are only safe if they know when they are wrong. This project does not test Muse. It tests that basic requirement in a smaller setting: an open model (gemma3:4b) answering questions about real contracts. When a clause is missing, does it admit it or invent an answer?
+Independent Project by Charu Netra Sakthivel.
+
+AI agents now act on people's behalf. For example, Meta's Muse, launched in the US in September 2026, fills out forms and makes purchases for its users. Systems like this are only safe if they know when they are wrong. This project tests that basic requirement in a smaller setting: an open model (gemma3:4b) answering questions about real contracts. When a clause is missing, does it admit it or invent an answer?
 
 A small RAG system over commercial contracts. It uses EmbeddingGemma for retrieval and gemma3:4b (Q4_K_M, through Ollama) for answers, and runs on a MacBook. This project measures three things:
 
