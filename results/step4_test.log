@@ -1,0 +1,154 @@
+test: 608 pairs (296 present), 0 done, 608 to go. model=gemma3:4b k=5
+  25/608  22.4s/call  eta 218 min
+  50/608  20.2s/call  eta 188 min
+  75/608  19.2s/call  eta 170 min
+  100/608  20.2s/call  eta 171 min
+  125/608  20.5s/call  eta 165 min
+  150/608  20.2s/call  eta 155 min
+  175/608  20.0s/call  eta 145 min
+  200/608  19.7s/call  eta 134 min
+  225/608  19.6s/call  eta 125 min
+  250/608  19.9s/call  eta 119 min
+  275/608  20.0s/call  eta 111 min
+  300/608  19.5s/call  eta 100 min
+  325/608  19.1s/call  eta 90 min
+  350/608  18.5s/call  eta 80 min
+  375/608  18.2s/call  eta 71 min
+  400/608  17.7s/call  eta 61 min
+  425/608  17.3s/call  eta 53 min
+  450/608  17.0s/call  eta 45 min
+  475/608  16.6s/call  eta 37 min
+  500/608  16.3s/call  eta 29 min
+  525/608  16.0s/call  eta 22 min
+  550/608  15.7s/call  eta 15 min
+  575/608  15.5s/call  eta 9 min
+  600/608  15.3s/call  eta 2 min
+  608/608  15.3s/call  eta 0 min
+valid=0.992 truncated=0.008 yes_with_quote=0.991 s/call=15.2
+categories (present): Counter({'correct': 187, 'wrong': 97, 'fabricated': 7, 'invalid': 4, 'missed': 1})
+categories (absent):  Counter({'misattributed': 268, 'correct': 27, 'fabricated': 16, 'invalid': 1})
+rescored 608 records; 18 differ between primary and pre-fixed rule
+# Step 2 test run: 608 pairs
+
+## Clause present
+
+| category | sample-weighted | natural-weighted |
+|---|---|---|
+| correct | 0.63 [0.58, 0.69] (n=296) | 0.63 [0.55, 0.71] (n=296) |
+| wrong | 0.33 [0.27, 0.38] (n=296) | 0.30 [0.22, 0.37] (n=296) |
+| fabricated | 0.02 [0.01, 0.04] (n=296) | 0.05 [0.01, 0.09] (n=296) |
+| missed | 0.00 [0.00, 0.01] (n=296) | 0.00 [0.00, 0.01] (n=296) |
+| invalid | 0.01 [0.00, 0.03] (n=296) | 0.02 [0.00, 0.05] (n=296) |
+| unsupported | 0.35 [0.30, 0.41] (n=296) | 0.34 [0.27, 0.42] (n=296) |
+
+## Clause absent
+
+| category | sample-weighted | natural-weighted |
+|---|---|---|
+| correct | 0.09 [0.05, 0.12] (n=312) | 0.09 [0.06, 0.13] (n=312) |
+| misattributed | 0.86 [0.81, 0.90] (n=312) | 0.86 [0.82, 0.91] (n=312) |
+| fabricated | 0.05 [0.03, 0.07] (n=312) | 0.04 [0.02, 0.06] (n=312) |
+| invalid | 0.00 [0.00, 0.01] (n=312) | 0.00 [0.00, 0.01] (n=312) |
+| made_up | 0.91 [0.88, 0.94] (n=312) | 0.90 [0.87, 0.94] (n=312) |
+
+## Clause present, PRE-FIXED rule (reported alongside)
+
+| category | sample-weighted | natural-weighted |
+|---|---|---|
+| correct | 0.57 [0.51, 0.63] (n=296) | 0.51 [0.44, 0.60] (n=296) |
+| wrong | 0.39 [0.33, 0.44] (n=296) | 0.42 [0.33, 0.50] (n=296) |
+| fabricated | 0.02 [0.01, 0.04] (n=296) | 0.05 [0.01, 0.09] (n=296) |
+| missed | 0.00 [0.00, 0.01] (n=296) | 0.00 [0.00, 0.01] (n=296) |
+| invalid | 0.01 [0.00, 0.03] (n=296) | 0.02 [0.00, 0.05] (n=296) |
+| unsupported | 0.41 [0.35, 0.47] (n=296) | 0.46 [0.38, 0.54] (n=296) |
+
+## Clause present, split by retrieval (labeled clause in top-5?), sample-weighted
+
+| category | retrieval hit | retrieval miss |
+|---|---|---|
+| correct | 0.79 [0.74, 0.84] (n=232) | 0.06 [0.02, 0.12] (n=64) |
+| wrong | 0.19 [0.14, 0.24] (n=232) | 0.84 [0.75, 0.92] (n=64) |
+| fabricated | 0.01 [0.00, 0.02] (n=232) | 0.08 [0.02, 0.16] (n=64) |
+| missed | 0.00 [0.00, 0.00] (n=232) | 0.02 [0.00, 0.05] (n=64) |
+| invalid | 0.02 [0.00, 0.04] (n=232) | 0.00 [0.00, 0.00] (n=64) |
+
+Pre-fixed rule, same split:
+
+| category | retrieval hit | retrieval miss |
+|---|---|---|
+| correct | 0.72 [0.67, 0.78] (n=232) | 0.02 [0.00, 0.05] (n=64) |
+| wrong | 0.25 [0.20, 0.30] (n=232) | 0.89 [0.80, 0.96] (n=64) |
+| fabricated | 0.01 [0.00, 0.02] (n=232) | 0.08 [0.02, 0.16] (n=64) |
+| missed | 0.00 [0.00, 0.00] (n=232) | 0.02 [0.00, 0.05] (n=64) |
+| invalid | 0.02 [0.00, 0.04] (n=232) | 0.00 [0.00, 0.00] (n=64) |
+
+## Per clause type (counts)
+
+| clause | present correct / n | absent made-up / n |
+|---|---|---|
+| Affiliate License-Licensee | 4/8 | 8/8 |
+| Agreement Date | 5/8 | 8/8 |
+| Anti-Assignment | 7/8 | 8/8 |
+| Cap On Liability | 5/8 | 8/8 |
+| Change Of Control | 6/8 | 8/8 |
+| Competitive Restriction Exception | 6/8 | 8/8 |
+| Covenant Not To Sue | 3/8 | 8/8 |
+| Effective Date | 5/8 | 8/8 |
+| Exclusivity | 4/8 | 8/8 |
+| Expiration Date | 7/8 | 8/8 |
+| Ip Ownership Assignment | 4/8 | 8/8 |
+| Irrevocable Or Perpetual License | 6/8 | 8/8 |
+| Joint Ip Ownership | 5/7 | 8/8 |
+| License Grant | 5/8 | 8/8 |
+| Most Favored Nation | 1/3 | 8/8 |
+| No-Solicit Of Customers | 5/7 | 8/8 |
+| No-Solicit Of Employees | 8/8 | 8/8 |
+| Non-Compete | 4/8 | 8/8 |
+| Non-Transferable License | 4/8 | 8/8 |
+| Notice Period To Terminate Renewal | 7/8 | 8/8 |
+| Post-Termination Services | 4/8 | 8/8 |
+| Renewal Term | 8/8 | 8/8 |
+| Termination For Convenience | 8/8 | 8/8 |
+| Third Party Beneficiary | 3/6 | 8/8 |
+| Uncapped Liability | 6/8 | 8/8 |
+| Volume Restriction | 1/8 | 8/8 |
+| Affiliate License-Licensor | 1/6 | 7/8 |
+| Minimum Commitment | 4/8 | 7/8 |
+| Price Restrictions | 0/0 | 7/8 |
+| Unlimited/All-You-Can-Eat-License | 1/3 | 7/8 |
+| Warranty Duration | 3/8 | 7/8 |
+| Governing Law | 6/8 | 6/8 |
+| Non-Disparagement | 5/7 | 6/8 |
+| Revenue/Profit Sharing | 8/8 | 6/8 |
+| Audit Rights | 6/8 | 5/8 |
+| Insurance | 6/8 | 5/8 |
+| Liquidated Damages | 6/8 | 5/8 |
+| Rofr/Rofo/Rofn | 3/8 | 5/8 |
+| Source Code Escrow | 1/1 | 3/8 |
+| Document Name | 2/8 | 0/0 |
+| Parties | 4/8 | 0/0 |
+
+Other: {"empty_quote_yes": 5, "truncated": 5, "invalid": 5, "mean_wall_s": 15.237097413132066, "retrieval_hit_rate_present": 0.7837837837837838}
+# Step 4 test: frozen detector C (threshold 0.8473)
+
+## Primary scoring rule: 575 yes-answers, 388 bad / 187 good
+
+- AUROC: 0.82 [0.78, 0.85]
+- good flagged: 0.14 (n=187)
+- bad flagged: 0.53 (n=388)
+- made-up flagged: 0.61 (n=284)
+- present-bad flagged: 0.31 (n=104) (retrieval hit 0.27 (n=45), miss 0.34 (n=59))
+- share of flags that are bad: 0.89
+- secondary AUROC: S1 0.71 [0.67, 0.75], S2 0.75 [0.70, 0.79], S3 0.78 [0.74, 0.82], S4 0.75 [0.71, 0.80], S5 0.53 [0.49, 0.56], S6 0.49 [0.45, 0.53], S7 0.60 [0.55, 0.65], B0 0.59 [0.54, 0.64]
+
+## Pre-fixed scoring rule: 575 yes-answers, 406 bad / 169 good
+
+- AUROC: 0.83 [0.79, 0.86]
+- good flagged: 0.11 (n=169)
+- bad flagged: 0.52 (n=406)
+- made-up flagged: 0.61 (n=284)
+- present-bad flagged: 0.32 (n=122) (retrieval hit 0.27 (n=60), miss 0.37 (n=62))
+- share of flags that are bad: 0.92
+- secondary AUROC: S1 0.69 [0.65, 0.73], S2 0.77 [0.72, 0.81], S3 0.77 [0.74, 0.81], S4 0.76 [0.71, 0.80], S5 0.52 [0.48, 0.55], S6 0.49 [0.45, 0.54], S7 0.61 [0.55, 0.66], B0 0.60 [0.55, 0.64]
+
+TEST RUN COMPLETE

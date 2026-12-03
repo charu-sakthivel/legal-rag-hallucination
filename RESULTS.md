@@ -299,3 +299,35 @@ Everything below is committed to git before any test pair is generated.
   - Primary: C's AUROC with CI, and the flag rates at the frozen threshold, under both scoring rules.
   - Secondary, descriptive only: single-signal AUROCs and B0 using the dev clause rates.
   - Nothing is changed after the test results are seen.
+
+## Step 4: test run (single run, 2026-12-02)
+
+Ran once with the configuration frozen in commit 3ea76c6 (`caffeinate -i sh scripts/run_test.sh`, exit 0; the ASR job was running at the same time, mean 15.2 s/call). Nothing was changed after the results were seen. Outputs: results/step2_test.jsonl, results/step2_test_summary.{json,md}, results/step4_test_detector.{json,md}, results/step4_test_features.jsonl, log in results/step4_test.log.
+
+Answers: 608 pairs from 102 test contracts (296 present / 312 absent), sample-weighted, 95% cluster-bootstrap CIs.
+
+| | dev | test |
+|---|---|---|
+| absent: made-up | 0.92 [0.89, 0.95] | 0.91 [0.88, 0.94] |
+| absent: misattributed / fabricated | 0.88 / 0.04 | 0.86 / 0.05 |
+| absent: correct ("no") | 0.07 [0.04, 0.10] | 0.09 [0.05, 0.12] |
+| present: correct (primary rule) | 0.63 [0.58, 0.68] | 0.63 [0.58, 0.69] |
+| present: wrong (primary rule) | 0.33 [0.29, 0.38] | 0.33 [0.27, 0.38] |
+| present: correct (pre-fixed rule) | 0.60 [0.55, 0.66] | 0.57 [0.51, 0.63] |
+| present, retrieval hit: correct | 0.79 [0.74, 0.83] | 0.79 [0.74, 0.84] |
+| present, retrieval miss: wrong | 0.86 [0.78, 0.94] | 0.84 [0.75, 0.92] |
+
+Detector C (frozen, threshold 0.8473), primary rule; dev = 5-fold out-of-fold, test = frozen model:
+
+| | dev | test |
+|---|---|---|
+| AUROC | 0.82 [0.78, 0.85] | 0.82 [0.78, 0.85] |
+| good answers flagged (target ≤ 0.10) | 0.10 | 0.14 (n=187) |
+| bad answers flagged | 0.44 | 0.53 (n=388) |
+| made-up (absent) flagged | 0.50 | 0.61 (n=284) |
+| present-bad flagged | 0.30 | 0.31 (n=104) |
+| share of flags that are bad | 0.90 | 0.89 |
+
+Pre-fixed rule on test: AUROC 0.83 [0.79, 0.86]; good flagged 0.11, bad 0.52, share of flags bad 0.92. Secondary test AUROCs (primary rule): S3 0.78, S2 0.75, S4 0.75, S1 0.71, S7 0.60, S5 0.53, S6 0.49, B0 0.59 [0.54, 0.64].
+
+Notes: the frozen threshold flagged 14% of good test answers, above the 10% target chosen on dev. This was not adjusted. The higher catch rate on test comes with that higher false-flag rate. The dev flag rates use a threshold chosen on the pooled out-of-fold dev scores (so they hit 10% by construction), while the test rates use the threshold frozen from the refit model, so they are not exactly the same measurement.
