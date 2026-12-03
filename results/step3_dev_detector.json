@@ -1,0 +1,340 @@
+{
+ "n": 590,
+ "bad": 396,
+ "good": 194,
+ "results": {
+  "S1": {
+   "auroc": [
+    0.7259189836509424,
+    0.6811134552117576,
+    0.7721906977624956
+   ],
+   "op": {
+    "threshold": -0.32251906394958496,
+    "good_flagged": 0.0979381443298969,
+    "bad_flagged": [
+     0.3560606060606061,
+     396
+    ],
+    "made_up_flagged": [
+     0.4105263157894737,
+     285
+    ],
+    "present_bad_flagged": [
+     0.21621621621621623,
+     111
+    ],
+    "present_bad_retrieval_hit": [
+     0.24,
+     50
+    ],
+    "present_bad_retrieval_miss": [
+     0.19672131147540983,
+     61
+    ],
+    "share_of_flags_that_are_bad": 0.88125
+   }
+  },
+  "S2": {
+   "auroc": [
+    0.7742762678329689,
+    0.7339845765971299,
+    0.8133825572510321
+   ],
+   "op": {
+    "threshold": -0.07931399345397949,
+    "good_flagged": 0.0979381443298969,
+    "bad_flagged": [
+     0.3333333333333333,
+     396
+    ],
+    "made_up_flagged": [
+     0.3929824561403509,
+     285
+    ],
+    "present_bad_flagged": [
+     0.18018018018018017,
+     111
+    ],
+    "present_bad_retrieval_hit": [
+     0.14,
+     50
+    ],
+    "present_bad_retrieval_miss": [
+     0.21311475409836064,
+     61
+    ],
+    "share_of_flags_that_are_bad": 0.8741721854304636
+   }
+  },
+  "S3": {
+   "auroc": [
+    0.782698115172342,
+    0.7403182553451615,
+    0.8267468309608227
+   ],
+   "op": {
+    "threshold": -0.32674798369407654,
+    "good_flagged": 0.0979381443298969,
+    "bad_flagged": [
+     0.4116161616161616,
+     396
+    ],
+    "made_up_flagged": [
+     0.47719298245614034,
+     285
+    ],
+    "present_bad_flagged": [
+     0.24324324324324326,
+     111
+    ],
+    "present_bad_retrieval_hit": [
+     0.18,
+     50
+    ],
+    "present_bad_retrieval_miss": [
+     0.29508196721311475,
+     61
+    ],
+    "share_of_flags_that_are_bad": 0.8956043956043956
+   }
+  },
+  "S4": {
+   "auroc": [
+    0.7583502551286057,
+    0.721654610980846,
+    0.7944376198289488
+   ],
+   "op": {
+    "threshold": Infinity,
+    "good_flagged": 0.0,
+    "bad_flagged": [
+     0.0,
+     396
+    ],
+    "made_up_flagged": [
+     0.0,
+     285
+    ],
+    "present_bad_flagged": [
+     0.0,
+     111
+    ],
+    "present_bad_retrieval_hit": [
+     0.0,
+     50
+    ],
+    "present_bad_retrieval_miss": [
+     0.0,
+     61
+    ],
+    "share_of_flags_that_are_bad": null
+   }
+  },
+  "S5": {
+   "auroc": [
+    0.5131859835468083,
+    0.47349638387852694,
+    0.550239663705313
+   ],
+   "op": {
+    "threshold": Infinity,
+    "good_flagged": 0.0,
+    "bad_flagged": [
+     0.0,
+     396
+    ],
+    "made_up_flagged": [
+     0.0,
+     285
+    ],
+    "present_bad_flagged": [
+     0.0,
+     111
+    ],
+    "present_bad_retrieval_hit": [
+     0.0,
+     50
+    ],
+    "present_bad_retrieval_miss": [
+     0.0,
+     61
+    ],
+    "share_of_flags_that_are_bad": null
+   }
+  },
+  "S6": {
+   "auroc": [
+    0.519251796313652,
+    0.4794643532366738,
+    0.5589171263607335
+   ],
+   "op": {
+    "threshold": -0.9478260869565217,
+    "good_flagged": 0.0979381443298969,
+    "bad_flagged": [
+     0.15404040404040403,
+     396
+    ],
+    "made_up_flagged": [
+     0.13333333333333333,
+     285
+    ],
+    "present_bad_flagged": [
+     0.2072072072072072,
+     111
+    ],
+    "present_bad_retrieval_hit": [
+     0.24,
+     50
+    ],
+    "present_bad_retrieval_miss": [
+     0.18032786885245902,
+     61
+    ],
+    "share_of_flags_that_are_bad": 0.7625
+   }
+  },
+  "S7": {
+   "auroc": [
+    0.6084687076955119,
+    0.5680240419601161,
+    0.6502291787384566
+   ],
+   "op": {
+    "threshold": Infinity,
+    "good_flagged": 0.0,
+    "bad_flagged": [
+     0.0,
+     396
+    ],
+    "made_up_flagged": [
+     0.0,
+     285
+    ],
+    "present_bad_flagged": [
+     0.0,
+     111
+    ],
+    "present_bad_retrieval_hit": [
+     0.0,
+     50
+    ],
+    "present_bad_retrieval_miss": [
+     0.0,
+     61
+    ],
+    "share_of_flags_that_are_bad": null
+   }
+  },
+  "B0": {
+   "auroc": [
+    0.5387444027907945,
+    0.4888761421594774,
+    0.5867625836806871
+   ],
+   "op": {
+    "threshold": 0.9,
+    "good_flagged": 0.0979381443298969,
+    "bad_flagged": [
+     0.07323232323232323,
+     396
+    ],
+    "made_up_flagged": [
+     0.03859649122807018,
+     285
+    ],
+    "present_bad_flagged": [
+     0.16216216216216217,
+     111
+    ],
+    "present_bad_retrieval_hit": [
+     0.14,
+     50
+    ],
+    "present_bad_retrieval_miss": [
+     0.18032786885245902,
+     61
+    ],
+    "share_of_flags_that_are_bad": 0.6041666666666666
+   }
+  },
+  "C": {
+   "auroc": [
+    0.8165286889513693,
+    0.7772850334478459,
+    0.8528590657147501
+   ],
+   "op": {
+    "threshold": 0.8674345027166206,
+    "good_flagged": 0.0979381443298969,
+    "bad_flagged": [
+     0.44191919191919193,
+     396
+    ],
+    "made_up_flagged": [
+     0.4982456140350877,
+     285
+    ],
+    "present_bad_flagged": [
+     0.2972972972972973,
+     111
+    ],
+    "present_bad_retrieval_hit": [
+     0.2,
+     50
+    ],
+    "present_bad_retrieval_miss": [
+     0.3770491803278688,
+     61
+    ],
+    "share_of_flags_that_are_bad": 0.9020618556701031
+   }
+  },
+  "C2": {
+   "auroc": [
+    0.8133786316776007,
+    0.7733225764485934,
+    0.8509086527630514
+   ],
+   "op": {
+    "threshold": 0.8549644178443626,
+    "good_flagged": 0.0979381443298969,
+    "bad_flagged": [
+     0.4621212121212121,
+     396
+    ],
+    "made_up_flagged": [
+     0.5228070175438596,
+     285
+    ],
+    "present_bad_flagged": [
+     0.3063063063063063,
+     111
+    ],
+    "present_bad_retrieval_hit": [
+     0.2,
+     50
+    ],
+    "present_bad_retrieval_miss": [
+     0.39344262295081966,
+     61
+    ],
+    "share_of_flags_that_are_bad": 0.905940594059406
+   }
+  }
+ },
+ "best_by_auroc": "C",
+ "selected": "C",
+ "selected_beats_B0_ci": true,
+ "C_full_dev_weights_standardized": {
+  "intercept": 1.0147256015396169,
+  "S1": -0.45350444811274754,
+  "S2": 0.9018962902931399,
+  "S3": 1.0181879783859307,
+  "S4": 0.20316725939156133,
+  "S5": 0.0168482855617657,
+  "S6": 0.32558932829680903,
+  "S7": 0.11655695203708234
+ }
+}

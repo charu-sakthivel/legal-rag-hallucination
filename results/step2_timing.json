@@ -1,0 +1,217 @@
+{
+ "model": "gemma3:4b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 300
+ },
+ "k": 5,
+ "wall_s": 85.35594177246094,
+ "calls": [
+  {
+   "id": "CHANGEPOINTCORP_03_08_2000-EX-10.6-LICENSE AND HOSTING AGREEMENT__Audit Rights",
+   "clause": "Audit Rights",
+   "present": true,
+   "raw": "{\"found\": true, \"answer\": \"Yes, Corio shall keep true and accurate books of accounts and records for determining the amounts payable to Changepoint under this Agreement. Such books and records shall be kept for at least three (3) years following the end of the calendar month to which they pertain, and shall be open for inspection by an independent certified public accountant reasonably acceptable to Corio, and made subject to Corio's standard non-disclosure agreement, for the sole purpose of verifying the amounts payable to Changepoint under this Agreement.\", \"quote\": \"Corio shall keep true and accurate books of accounts and records for determining the amounts payable to Changepoint under this Agreement. Such books and records shall be kept for at least three (3) years following the end of the calendar month to which they pertain, and shall be open for inspection by an independent certified public accountant reasonably acceptable to Corio, and made subject to Corio's standard non-disclosure agreement, for the sole purpose of verifying the amounts payable to Changepoint under this Agreement.\"}",
+   "parsed": {
+    "found": true,
+    "answer": "Yes, Corio shall keep true and accurate books of accounts and records for determining the amounts payable to Changepoint under this Agreement. Such books and records shall be kept for at least three (3) years following the end of the calendar month to which they pertain, and shall be open for inspection by an independent certified public accountant reasonably acceptable to Corio, and made subject to Corio's standard non-disclosure agreement, for the sole purpose of verifying the amounts payable to Changepoint under this Agreement.",
+    "quote": "Corio shall keep true and accurate books of accounts and records for determining the amounts payable to Changepoint under this Agreement. Such books and records shall be kept for at least three (3) years following the end of the calendar month to which they pertain, and shall be open for inspection by an independent certified public accountant reasonably acceptable to Corio, and made subject to Corio's standard non-disclosure agreement, for the sole purpose of verifying the amounts payable to Changepoint under this Agreement."
+   },
+   "prompt_tokens": 1199,
+   "output_tokens": 219,
+   "prompt_s": 3.793322,
+   "gen_s": 6.284463,
+   "total_s": 10.088948416,
+   "load_s": 0.000963041
+  },
+  {
+   "id": "SECURIANFUNDSTRUST_05_01_2012-EX-99.28.H.9-NET INVESTMENT INCOME MAINTENANCE AGREEMENT__Agreement Date",
+   "clause": "Agreement Date",
+   "present": true,
+   "raw": "{\"found\": true, \"answer\": \"May 1, 2012\", \"quote\": \"NOW, THEREFORE, the parties hereto agree as follows: 2 1. Net Investment Income Maintenance. 1.1 Net Investment Income. \\\"Fund Investment Income\\\", as defined in paragraph 1.2 below, minus \\\"Fund Operating Expenses\\\" as defined in paragraph 1.3 below equals Net Investment Income. If the Fund's Net Investment Income on any day is below zero, the Investment Adviser shall waive its Advisory Fee or reimburse the Fund an amount (defined as \\\"Expense Waiver\\\") sufficient to produce a Net Investment Income of zero.\"}",
+   "parsed": {
+    "found": true,
+    "answer": "May 1, 2012",
+    "quote": "NOW, THEREFORE, the parties hereto agree as follows: 2 1. Net Investment Income Maintenance. 1.1 Net Investment Income. \"Fund Investment Income\", as defined in paragraph 1.2 below, minus \"Fund Operating Expenses\" as defined in paragraph 1.3 below equals Net Investment Income. If the Fund's Net Investment Income on any day is below zero, the Investment Adviser shall waive its Advisory Fee or reimburse the Fund an amount (defined as \"Expense Waiver\") sufficient to produce a Net Investment Income of zero."
+   },
+   "prompt_tokens": 1345,
+   "output_tokens": 136,
+   "prompt_s": 3.949944,
+   "gen_s": 3.910022,
+   "total_s": 7.898361917,
+   "load_s": 0.001598542
+  },
+  {
+   "id": "IMMUNOMEDICSINC_08_07_2019-EX-10.1-PROMOTION AGREEMENT__Rofr/Rofo/Rofn",
+   "clause": "Rofr/Rofo/Rofn",
+   "present": true,
+   "raw": "{\"found\": true, \"answer\": \"The agreement outlines a process for dispute resolution that includes negotiation, mediation, and binding arbitration.\", \"quote\": \"Before any Dispute may be submitted to mediation or arbitration as provided below, the Dispute shall be referred to the President of Janssen and the Chief Executive Officer of Company for discussion and attempted resolution. No statements made by either Party during such discussions will be used by the other Party or admissible in arbitration or any subsequent proceeding for resolving the dispute.\"}",
+   "parsed": {
+    "found": true,
+    "answer": "The agreement outlines a process for dispute resolution that includes negotiation, mediation, and binding arbitration.",
+    "quote": "Before any Dispute may be submitted to mediation or arbitration as provided below, the Dispute shall be referred to the President of Janssen and the Chief Executive Officer of Company for discussion and attempted resolution. No statements made by either Party during such discussions will be used by the other Party or admissible in arbitration or any subsequent proceeding for resolving the dispute."
+   },
+   "prompt_tokens": 1180,
+   "output_tokens": 99,
+   "prompt_s": 3.402147,
+   "gen_s": 2.883065,
+   "total_s": 6.316149333,
+   "load_s": 0.001222333
+  },
+  {
+   "id": "ArmstrongFlooringInc_20190107_8-K_EX-10.2_11471795_EX-10.2_Intellectual Property Agreement__Covenant Not To Sue",
+   "clause": "Covenant Not To Sue",
+   "present": true,
+   "raw": "{\"found\": true, \"answer\": \"Yes, a party is prohibited from challenging the other party's intellectual property or bringing claims against it.\", \"quote\": \"me, or contest, challenge, or otherwise take any action adverse to the Company's and its Affiliates' ownership of or rights in and to the Company Licensed IP, or assist any person in doing the same. 8\\\" and \\\"Each Party (the \\\"Indemnifying Party\\\") agrees to indemnify, defend and hold harmless the other Party and its Affiliates and their respective employees, 9\\\"\"}",
+   "parsed": {
+    "found": true,
+    "answer": "Yes, a party is prohibited from challenging the other party's intellectual property or bringing claims against it.",
+    "quote": "me, or contest, challenge, or otherwise take any action adverse to the Company's and its Affiliates' ownership of or rights in and to the Company Licensed IP, or assist any person in doing the same. 8\" and \"Each Party (the \"Indemnifying Party\") agrees to indemnify, defend and hold harmless the other Party and its Affiliates and their respective employees, 9\""
+   },
+   "prompt_tokens": 1447,
+   "output_tokens": 120,
+   "prompt_s": 4.232075,
+   "gen_s": 3.443378,
+   "total_s": 7.740700208,
+   "load_s": 0.001826916
+  },
+  {
+   "id": "BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT__Expiration Date",
+   "clause": "Expiration Date",
+   "present": true,
+   "raw": "{\"found\": true, \"answer\": \"one year\", \"quote\": \"This Agreement will take effect on the Effective Date and remain in effect for a period of 1 year\"}",
+   "parsed": {
+    "found": true,
+    "answer": "one year",
+    "quote": "This Agreement will take effect on the Effective Date and remain in effect for a period of 1 year"
+   },
+   "prompt_tokens": 1367,
+   "output_tokens": 38,
+   "prompt_s": 3.978693,
+   "gen_s": 1.070651,
+   "total_s": 5.102874125,
+   "load_s": 0.001723292
+  },
+  {
+   "id": "Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT__No-Solicit Of Employees",
+   "clause": "No-Solicit Of Employees",
+   "present": true,
+   "raw": "{\"found\": true, \"answer\": \"Yes, during the term of the agreement and for five years thereafter, each party is prohibited from hiring, soliciting, or contracting with the other party\u2019s employees without prior written consent.\", \"quote\": \"15.9 Non-Solicitation of Employees. During the term hereof and for a period of five (5) years thereafter, each Party agrees not to, either directly or indirectly, for itself or on behalf of any other person, firm, partnership, corporation or other entity hire, solicit, contract for, attempt to solicit, or cause to be solicited, the employment or services of any current or previous employee of the other Party (unless a period of sixty months has elapsed from the last date that such employee was employed by such party) without the prior written consent of such other Party.\"}",
+   "parsed": {
+    "found": true,
+    "answer": "Yes, during the term of the agreement and for five years thereafter, each party is prohibited from hiring, soliciting, or contracting with the other party\u2019s employees without prior written consent.",
+    "quote": "15.9 Non-Solicitation of Employees. During the term hereof and for a period of five (5) years thereafter, each Party agrees not to, either directly or indirectly, for itself or on behalf of any other person, firm, partnership, corporation or other entity hire, solicit, contract for, attempt to solicit, or cause to be solicited, the employment or services of any current or previous employee of the other Party (unless a period of sixty months has elapsed from the last date that such employee was employed by such party) without the prior written consent of such other Party."
+   },
+   "prompt_tokens": 1370,
+   "output_tokens": 171,
+   "prompt_s": 3.9917,
+   "gen_s": 4.890562,
+   "total_s": 8.975687917,
+   "load_s": 0.001033834
+  },
+  {
+   "id": "KitovPharmaLtd_20190326_20-F_EX-4.15_11584449_EX-4.15_Manufacturing Agreement__Rofr/Rofo/Rofn",
+   "clause": "Rofr/Rofo/Rofn",
+   "present": false,
+   "raw": "{\"found\": true, \"answer\": \"The excerpts do not explicitly state a right of first refusal, first offer, or first negotiation.\", \"quote\": \"11.7 This Agreement may be executed in any number of counterparts, each of which shall be deemed an original and all of which taken together shall be one and the same agreement.\"}",
+   "parsed": {
+    "found": true,
+    "answer": "The excerpts do not explicitly state a right of first refusal, first offer, or first negotiation.",
+    "quote": "11.7 This Agreement may be executed in any number of counterparts, each of which shall be deemed an original and all of which taken together shall be one and the same agreement."
+   },
+   "prompt_tokens": 1394,
+   "output_tokens": 71,
+   "prompt_s": 4.071444,
+   "gen_s": 2.044911,
+   "total_s": 6.203164,
+   "load_s": 0.001439708
+  },
+  {
+   "id": "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement2__Volume Restriction",
+   "clause": "Volume Restriction",
+   "present": false,
+   "raw": "{\"found\": false, \"answer\": \"not found\", \"quote\": \"\"}",
+   "parsed": {
+    "found": false,
+    "answer": "not found",
+    "quote": ""
+   },
+   "prompt_tokens": 1176,
+   "output_tokens": 17,
+   "prompt_s": 3.411128,
+   "gen_s": 0.457022,
+   "total_s": 3.904736792,
+   "load_s": 0.0022275
+  },
+  {
+   "id": "PHREESIA,INC_05_28_2019-EX-10.18-STRATEGIC ALLIANCE AGREEMENT__Third Party Beneficiary",
+   "clause": "Third Party Beneficiary",
+   "present": false,
+   "raw": "{\"found\": true, \"answer\": \"No, this Agreement is for the sole benefit of the Parties, their respective permitted successors and assigns, and the Persons indemnified in Section 22.\", \"quote\": \"28.5 No Third Party Beneficiaries. This Agreement is for the sole benefit of the Parties, their respective permitted successors and assigns, and the Persons indemnified in Section 22, and nothing herein, express or implied, is intended to or will confer on any other Person any legal or equitable right, benefit, or remedy of any nature whatsoever under or by reason of this Agreement.\"}",
+   "parsed": {
+    "found": true,
+    "answer": "No, this Agreement is for the sole benefit of the Parties, their respective permitted successors and assigns, and the Persons indemnified in Section 22.",
+    "quote": "28.5 No Third Party Beneficiaries. This Agreement is for the sole benefit of the Parties, their respective permitted successors and assigns, and the Persons indemnified in Section 22, and nothing herein, express or implied, is intended to or will confer on any other Person any legal or equitable right, benefit, or remedy of any nature whatsoever under or by reason of this Agreement."
+   },
+   "prompt_tokens": 1137,
+   "output_tokens": 126,
+   "prompt_s": 3.328017,
+   "gen_s": 3.622065,
+   "total_s": 7.044129667,
+   "load_s": 0.00171775
+  },
+  {
+   "id": "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement1__Unlimited/All-You-Can-Eat-License",
+   "clause": "Unlimited/All-You-Can-Eat-License",
+   "present": false,
+   "raw": "{\"found\": false, \"answer\": \"\", \"quote\": \"\"}",
+   "parsed": {
+    "found": false,
+    "answer": "",
+    "quote": ""
+   },
+   "prompt_tokens": 1608,
+   "output_tokens": 14,
+   "prompt_s": 4.745267,
+   "gen_s": 0.411256,
+   "total_s": 5.213130625,
+   "load_s": 0.001197208
+  },
+  {
+   "id": "CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement__Liquidated Damages",
+   "clause": "Liquidated Damages",
+   "present": false,
+   "raw": "{\"found\": true, \"answer\": \"Each Party shall be free, pursuant to Article 12, to seek, without restriction as to the number of times it may seek, damages, costs and remedies that may be available to it under Applicable Law or in equity and shall be entitled to offset the amount of any damages and costs obtained against the other Party in a final determination under Section 12.3, against any amounts otherwise due to such other Party under this Agreement.\", \"quote\": \"Each Party shall be free, pursuant to Article 12, to seek, without restriction as to the number of times it may seek, damages, costs and remedies that may be available to it under Applicable Law or in equity and shall be entitled to offset the amount of any damages and costs obtained against the other Party in a final determination under Section 12.3, against any amounts otherwise due to such other Party under this Agreement.\"}",
+   "parsed": {
+    "found": true,
+    "answer": "Each Party shall be free, pursuant to Article 12, to seek, without restriction as to the number of times it may seek, damages, costs and remedies that may be available to it under Applicable Law or in equity and shall be entitled to offset the amount of any damages and costs obtained against the other Party in a final determination under Section 12.3, against any amounts otherwise due to such other Party under this Agreement.",
+    "quote": "Each Party shall be free, pursuant to Article 12, to seek, without restriction as to the number of times it may seek, damages, costs and remedies that may be available to it under Applicable Law or in equity and shall be entitled to offset the amount of any damages and costs obtained against the other Party in a final determination under Section 12.3, against any amounts otherwise due to such other Party under this Agreement."
+   },
+   "prompt_tokens": 1309,
+   "output_tokens": 191,
+   "prompt_s": 3.790285,
+   "gen_s": 5.487821,
+   "total_s": 9.323282375,
+   "load_s": 0.001204791
+  },
+  {
+   "id": "ClickstreamCorp_20200330_1-A_EX1A-6 MAT CTRCT_12089935_EX1A-6 MAT CTRCT_Development Agreement__Rofr/Rofo/Rofn",
+   "clause": "Rofr/Rofo/Rofn",
+   "present": false,
+   "raw": "{\"found\": true, \"answer\": \"The Client has the unilateral right to cancel this agreement at any time within a 7-day notice period.\", \"quote\": \"Client has the unilateral right to cancel this agreement at any time within a 7-day notice period.\"}",
+   "parsed": {
+    "found": true,
+    "answer": "The Client has the unilateral right to cancel this agreement at any time within a 7-day notice period.",
+    "quote": "Client has the unilateral right to cancel this agreement at any time within a 7-day notice period."
+   },
+   "prompt_tokens": 1333,
+   "output_tokens": 58,
+   "prompt_s": 3.960842,
+   "gen_s": 1.64817,
+   "total_s": 5.691536125,
+   "load_s": 0.002420292
+  }
+ ]
+}

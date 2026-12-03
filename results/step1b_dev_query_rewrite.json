@@ -1,0 +1,1158 @@
+{
+ "overall": {
+  "1": {
+   "orig": [
+    0.3980028530670471,
+    0.3742730420656635,
+    0.42283563315071193
+   ],
+   "plain": [
+    0.4992867332382311,
+    0.4757009083798129,
+    0.5256524704140781
+   ],
+   "diff": [
+    0.10128388017118402,
+    0.079702730428114,
+    0.12500427496580024
+   ]
+  },
+  "5": {
+   "orig": [
+    0.5920114122681883,
+    0.5694416666666666,
+    0.6148815230737943
+   ],
+   "plain": [
+    0.7289586305278174,
+    0.7049426310716007,
+    0.7527757730898922
+   ],
+   "diff": [
+    0.1369472182596291,
+    0.11415863602668644,
+    0.15903166313063913
+   ]
+  },
+  "10": {
+   "orig": [
+    0.6932952924393724,
+    0.6720703224829975,
+    0.7152760836774369
+   ],
+   "plain": [
+    0.8245363766048502,
+    0.8004479878572877,
+    0.8489713368497447
+   ],
+   "diff": [
+    0.1312410841654779,
+    0.11009073347378624,
+    0.1541956753809654
+   ]
+  }
+ },
+ "per_clause": {
+  "Document Name": {
+   "n": 100,
+   "orig@5": [
+    0.07,
+    0.02,
+    0.12
+   ],
+   "plain@5": [
+    0.2,
+    0.13,
+    0.28
+   ],
+   "diff@5": [
+    0.13,
+    0.07,
+    0.2
+   ],
+   "chance@5": 0.1833969840190603,
+   "frac_rel_chunk0": 0.71,
+   "frac_only_chunk0": 0.71,
+   "median_chunk0_rank_orig": 28.0,
+   "median_chunk0_rank_plain": 12.0,
+   "median_n_chunks": 41.5
+  },
+  "Parties": {
+   "n": 100,
+   "orig@5": [
+    0.06,
+    0.02,
+    0.11
+   ],
+   "plain@5": [
+    0.16,
+    0.09,
+    0.23024999999999865
+   ],
+   "diff@5": [
+    0.1,
+    0.04,
+    0.17
+   ],
+   "chance@5": 0.2025948517174054,
+   "frac_rel_chunk0": 0.89,
+   "frac_only_chunk0": 0.73,
+   "median_chunk0_rank_orig": 34.0,
+   "median_chunk0_rank_plain": 14.5,
+   "median_n_chunks": 41.5
+  },
+  "Effective Date": {
+   "n": 78,
+   "orig@5": [
+    0.2564102564102564,
+    0.16666666666666666,
+    0.34615384615384615
+   ],
+   "plain@5": [
+    0.47435897435897434,
+    0.358974358974359,
+    0.5769230769230769
+   ],
+   "diff@5": [
+    0.21794871794871795,
+    0.11538461538461539,
+    0.32051282051282054
+   ],
+   "chance@5": 0.1833539429617647,
+   "frac_rel_chunk0": 0.6282051282051282,
+   "frac_only_chunk0": 0.5769230769230769,
+   "median_chunk0_rank_orig": 31.5,
+   "median_chunk0_rank_plain": 14.5,
+   "median_n_chunks": 41.0
+  },
+  "Expiration Date": {
+   "n": 87,
+   "orig@5": [
+    0.8620689655172413,
+    0.7816091954022989,
+    0.9310344827586207
+   ],
+   "plain@5": [
+    0.9540229885057471,
+    0.9077586206896552,
+    0.9885057471264368
+   ],
+   "diff@5": [
+    0.09195402298850575,
+    0.022988505747126436,
+    0.16091954022988506
+   ],
+   "chance@5": 0.19903723230993337,
+   "frac_rel_chunk0": 0.034482758620689655,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 38.0,
+   "median_chunk0_rank_plain": 24.0,
+   "median_n_chunks": 52.0
+  },
+  "Governing Law": {
+   "n": 94,
+   "orig@5": [
+    0.9893617021276596,
+    0.9680851063829787,
+    1.0
+   ],
+   "plain@5": [
+    0.9787234042553191,
+    0.9468085106382979,
+    1.0
+   ],
+   "diff@5": [
+    -0.010638297872340425,
+    -0.031914893617021274,
+    0.0
+   ],
+   "chance@5": 0.19307121399043828,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 36.0,
+   "median_chunk0_rank_plain": 22.5,
+   "median_n_chunks": 44.0
+  },
+  "Change Of Control": {
+   "n": 23,
+   "orig@5": [
+    0.8695652173913043,
+    0.7391304347826086,
+    1.0
+   ],
+   "plain@5": [
+    0.9130434782608695,
+    0.782608695652174,
+    1.0
+   ],
+   "diff@5": [
+    0.043478260869565216,
+    0.0,
+    0.13043478260869565
+   ],
+   "chance@5": 0.1597071273972662,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 65.0,
+   "median_chunk0_rank_plain": 51.0,
+   "median_n_chunks": 118.0
+  },
+  "Anti-Assignment": {
+   "n": 77,
+   "orig@5": [
+    0.974025974025974,
+    0.935064935064935,
+    1.0
+   ],
+   "plain@5": [
+    0.974025974025974,
+    0.935064935064935,
+    1.0
+   ],
+   "diff@5": [
+    0.0,
+    -0.03896103896103896,
+    0.03896103896103896
+   ],
+   "chance@5": 0.19286732908544002,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 51.0,
+   "median_chunk0_rank_plain": 39.0,
+   "median_n_chunks": 58.0
+  },
+  "License Grant": {
+   "n": 51,
+   "orig@5": [
+    0.7450980392156863,
+    0.6274509803921569,
+    0.8627450980392157
+   ],
+   "plain@5": [
+    0.9019607843137255,
+    0.803921568627451,
+    0.9803921568627451
+   ],
+   "diff@5": [
+    0.1568627450980392,
+    0.058823529411764705,
+    0.2549019607843137
+   ],
+   "chance@5": 0.26848355558127024,
+   "frac_rel_chunk0": 0.0196078431372549,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 52.0,
+   "median_chunk0_rank_plain": 23.0,
+   "median_n_chunks": 80.0
+  },
+  "Audit Rights": {
+   "n": 45,
+   "orig@5": [
+    0.9333333333333333,
+    0.8444444444444444,
+    1.0
+   ],
+   "plain@5": [
+    0.9333333333333333,
+    0.8444444444444444,
+    1.0
+   ],
+   "diff@5": [
+    0.0,
+    -0.06666666666666667,
+    0.06666666666666667
+   ],
+   "chance@5": 0.18154165013014914,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 68.0,
+   "median_chunk0_rank_plain": 54.0,
+   "median_n_chunks": 89.0
+  },
+  "Uncapped Liability": {
+   "n": 29,
+   "orig@5": [
+    0.8620689655172413,
+    0.7241379310344828,
+    0.9655172413793104
+   ],
+   "plain@5": [
+    0.9655172413793104,
+    0.896551724137931,
+    1.0
+   ],
+   "diff@5": [
+    0.10344827586206896,
+    0.0,
+    0.20689655172413793
+   ],
+   "chance@5": 0.15697558850539864,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 61.0,
+   "median_chunk0_rank_plain": 57.0,
+   "median_n_chunks": 92.0
+  },
+  "Cap On Liability": {
+   "n": 63,
+   "orig@5": [
+    0.8095238095238095,
+    0.7142857142857143,
+    0.9047619047619048
+   ],
+   "plain@5": [
+    0.9365079365079365,
+    0.873015873015873,
+    0.9841269841269841
+   ],
+   "diff@5": [
+    0.12698412698412698,
+    0.031746031746031744,
+    0.2222222222222222
+   ],
+   "chance@5": 0.25332333727206585,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 58.0,
+   "median_chunk0_rank_plain": 52.0,
+   "median_n_chunks": 66.0
+  },
+  "Warranty Duration": {
+   "n": 22,
+   "orig@5": [
+    0.6818181818181818,
+    0.5,
+    0.8636363636363636
+   ],
+   "plain@5": [
+    0.7272727272727273,
+    0.5454545454545454,
+    0.9090909090909091
+   ],
+   "diff@5": [
+    0.045454545454545456,
+    0.0,
+    0.13636363636363635
+   ],
+   "chance@5": 0.21970872266494224,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 53.0,
+   "median_chunk0_rank_plain": 49.0,
+   "median_n_chunks": 72.0
+  },
+  "Agreement Date": {
+   "n": 92,
+   "orig@5": [
+    0.07608695652173914,
+    0.021739130434782608,
+    0.13043478260869565
+   ],
+   "plain@5": [
+    0.5869565217391305,
+    0.4891304347826087,
+    0.6847826086956522
+   ],
+   "diff@5": [
+    0.5108695652173914,
+    0.40217391304347827,
+    0.6086956521739131
+   ],
+   "chance@5": 0.19217688820575846,
+   "frac_rel_chunk0": 0.782608695652174,
+   "frac_only_chunk0": 0.7717391304347826,
+   "median_chunk0_rank_orig": 30.5,
+   "median_chunk0_rank_plain": 6.0,
+   "median_n_chunks": 40.5
+  },
+  "Renewal Term": {
+   "n": 40,
+   "orig@5": [
+    0.9,
+    0.8,
+    0.975
+   ],
+   "plain@5": [
+    0.9,
+    0.8,
+    0.975
+   ],
+   "diff@5": [
+    0.0,
+    -0.075,
+    0.075
+   ],
+   "chance@5": 0.22595581697650494,
+   "frac_rel_chunk0": 0.025,
+   "frac_only_chunk0": 0.025,
+   "median_chunk0_rank_orig": 43.5,
+   "median_chunk0_rank_plain": 36.5,
+   "median_n_chunks": 44.0
+  },
+  "Revenue/Profit Sharing": {
+   "n": 35,
+   "orig@5": [
+    0.4857142857142857,
+    0.3142857142857143,
+    0.6571428571428571
+   ],
+   "plain@5": [
+    0.7428571428571429,
+    0.6,
+    0.8857142857142857
+   ],
+   "diff@5": [
+    0.2571428571428571,
+    0.11428571428571428,
+    0.4
+   ],
+   "chance@5": 0.23961717318625675,
+   "frac_rel_chunk0": 0.02857142857142857,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 46.0,
+   "median_chunk0_rank_plain": 34.0,
+   "median_n_chunks": 60.0
+  },
+  "Insurance": {
+   "n": 35,
+   "orig@5": [
+    0.9714285714285714,
+    0.9142857142857143,
+    1.0
+   ],
+   "plain@5": [
+    0.9714285714285714,
+    0.9142857142857143,
+    1.0
+   ],
+   "diff@5": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "chance@5": 0.17830580947720728,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 81.0,
+   "median_chunk0_rank_plain": 71.0,
+   "median_n_chunks": 92.0
+  },
+  "Exclusivity": {
+   "n": 33,
+   "orig@5": [
+    0.30303030303030304,
+    0.15151515151515152,
+    0.45454545454545453
+   ],
+   "plain@5": [
+    0.36363636363636365,
+    0.21212121212121213,
+    0.5151515151515151
+   ],
+   "diff@5": [
+    0.06060606060606061,
+    -0.09090909090909091,
+    0.21212121212121213
+   ],
+   "chance@5": 0.20707662298847393,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 56.0,
+   "median_chunk0_rank_plain": 45.0,
+   "median_n_chunks": 80.0
+  },
+  "Ip Ownership Assignment": {
+   "n": 28,
+   "orig@5": [
+    0.7142857142857143,
+    0.5357142857142857,
+    0.8571428571428571
+   ],
+   "plain@5": [
+    0.8214285714285714,
+    0.6785714285714286,
+    0.9642857142857143
+   ],
+   "diff@5": [
+    0.10714285714285714,
+    -0.03571428571428571,
+    0.2857142857142857
+   ],
+   "chance@5": 0.18956447830142212,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 66.5,
+   "median_chunk0_rank_plain": 49.0,
+   "median_n_chunks": 96.5
+  },
+  "Non-Transferable License": {
+   "n": 33,
+   "orig@5": [
+    0.5757575757575758,
+    0.42424242424242425,
+    0.7272727272727273
+   ],
+   "plain@5": [
+    0.8484848484848485,
+    0.7272727272727273,
+    0.9696969696969697
+   ],
+   "diff@5": [
+    0.2727272727272727,
+    0.12121212121212122,
+    0.42424242424242425
+   ],
+   "chance@5": 0.18728079161512104,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 56.0,
+   "median_chunk0_rank_plain": 49.0,
+   "median_n_chunks": 92.0
+  },
+  "Affiliate License-Licensee": {
+   "n": 16,
+   "orig@5": [
+    0.6875,
+    0.4375,
+    0.875
+   ],
+   "plain@5": [
+    0.8125,
+    0.625,
+    1.0
+   ],
+   "diff@5": [
+    0.125,
+    0.0,
+    0.3125
+   ],
+   "chance@5": 0.1613216500715564,
+   "frac_rel_chunk0": 0.0625,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 85.5,
+   "median_chunk0_rank_plain": 71.0,
+   "median_n_chunks": 134.5
+  },
+  "Irrevocable Or Perpetual License": {
+   "n": 20,
+   "orig@5": [
+    0.65,
+    0.45,
+    0.85
+   ],
+   "plain@5": [
+    0.95,
+    0.85,
+    1.0
+   ],
+   "diff@5": [
+    0.3,
+    0.1,
+    0.5
+   ],
+   "chance@5": 0.19407880957727883,
+   "frac_rel_chunk0": 0.05,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 76.5,
+   "median_chunk0_rank_plain": 57.0,
+   "median_n_chunks": 96.0
+  },
+  "Non-Compete": {
+   "n": 27,
+   "orig@5": [
+    0.4074074074074074,
+    0.2222222222222222,
+    0.5925925925925926
+   ],
+   "plain@5": [
+    0.5925925925925926,
+    0.4074074074074074,
+    0.7777777777777778
+   ],
+   "diff@5": [
+    0.18518518518518517,
+    0.0,
+    0.37037037037037035
+   ],
+   "chance@5": 0.2079199193266167,
+   "frac_rel_chunk0": 0.037037037037037035,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 50.0,
+   "median_chunk0_rank_plain": 46.0,
+   "median_n_chunks": 92.0
+  },
+  "No-Solicit Of Customers": {
+   "n": 10,
+   "orig@5": [
+    0.6,
+    0.3,
+    0.9
+   ],
+   "plain@5": [
+    0.9,
+    0.7,
+    1.0
+   ],
+   "diff@5": [
+    0.3,
+    0.0,
+    0.6
+   ],
+   "chance@5": 0.22803517774343898,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 44.5,
+   "median_chunk0_rank_plain": 43.0,
+   "median_n_chunks": 82.0
+  },
+  "No-Solicit Of Employees": {
+   "n": 16,
+   "orig@5": [
+    0.9375,
+    0.8125,
+    1.0
+   ],
+   "plain@5": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "diff@5": [
+    0.0625,
+    0.0,
+    0.1875
+   ],
+   "chance@5": 0.20258174476106697,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 44.0,
+   "median_chunk0_rank_plain": 39.0,
+   "median_n_chunks": 56.0
+  },
+  "Termination For Convenience": {
+   "n": 37,
+   "orig@5": [
+    0.8918918918918919,
+    0.7837837837837838,
+    0.972972972972973
+   ],
+   "plain@5": [
+    0.918918918918919,
+    0.8378378378378378,
+    1.0
+   ],
+   "diff@5": [
+    0.02702702702702703,
+    -0.05405405405405406,
+    0.13513513513513514
+   ],
+   "chance@5": 0.2310523871834374,
+   "frac_rel_chunk0": 0.02702702702702703,
+   "frac_only_chunk0": 0.02702702702702703,
+   "median_chunk0_rank_orig": 39.0,
+   "median_chunk0_rank_plain": 35.0,
+   "median_n_chunks": 42.0
+  },
+  "Rofr/Rofo/Rofn": {
+   "n": 15,
+   "orig@5": [
+    0.6,
+    0.3333333333333333,
+    0.8666666666666667
+   ],
+   "plain@5": [
+    0.6,
+    0.3333333333333333,
+    0.8666666666666667
+   ],
+   "diff@5": [
+    0.0,
+    -0.2,
+    0.2
+   ],
+   "chance@5": 0.21539495231922767,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 68.0,
+   "median_chunk0_rank_plain": 59.0,
+   "median_n_chunks": 91.0
+  },
+  "Minimum Commitment": {
+   "n": 34,
+   "orig@5": [
+    0.47058823529411764,
+    0.3235294117647059,
+    0.6470588235294118
+   ],
+   "plain@5": [
+    0.7941176470588235,
+    0.6470588235294118,
+    0.9117647058823529
+   ],
+   "diff@5": [
+    0.3235294117647059,
+    0.17647058823529413,
+    0.5
+   ],
+   "chance@5": 0.2449238996437445,
+   "frac_rel_chunk0": 0.029411764705882353,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 60.0,
+   "median_chunk0_rank_plain": 53.0,
+   "median_n_chunks": 65.0
+  },
+  "Post-Termination Services": {
+   "n": 37,
+   "orig@5": [
+    0.8108108108108109,
+    0.6756756756756757,
+    0.918918918918919
+   ],
+   "plain@5": [
+    0.8108108108108109,
+    0.6756756756756757,
+    0.918918918918919
+   ],
+   "diff@5": [
+    0.0,
+    -0.10810810810810811,
+    0.10810810810810811
+   ],
+   "chance@5": 0.17909052545172482,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 87.0,
+   "median_chunk0_rank_plain": 82.0,
+   "median_n_chunks": 92.0
+  },
+  "Liquidated Damages": {
+   "n": 9,
+   "orig@5": [
+    0.7777777777777778,
+    0.4444444444444444,
+    1.0
+   ],
+   "plain@5": [
+    0.7777777777777778,
+    0.4444444444444444,
+    1.0
+   ],
+   "diff@5": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "chance@5": 0.12580226753582846,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 54.0,
+   "median_chunk0_rank_plain": 63.0,
+   "median_n_chunks": 92.0
+  },
+  "Covenant Not To Sue": {
+   "n": 22,
+   "orig@5": [
+    0.3181818181818182,
+    0.13636363636363635,
+    0.5
+   ],
+   "plain@5": [
+    0.7272727272727273,
+    0.5454545454545454,
+    0.9090909090909091
+   ],
+   "diff@5": [
+    0.4090909090909091,
+    0.22727272727272727,
+    0.6363636363636364
+   ],
+   "chance@5": 0.19293586944826588,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 57.5,
+   "median_chunk0_rank_plain": 57.0,
+   "median_n_chunks": 90.5
+  },
+  "Notice Period To Terminate Renewal": {
+   "n": 21,
+   "orig@5": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "plain@5": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "diff@5": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "chance@5": 0.19031318303701977,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 43.0,
+   "median_chunk0_rank_plain": 41.0,
+   "median_n_chunks": 44.0
+  },
+  "Competitive Restriction Exception": {
+   "n": 13,
+   "orig@5": [
+    0.46153846153846156,
+    0.15384615384615385,
+    0.6923076923076923
+   ],
+   "plain@5": [
+    0.6923076923076923,
+    0.46153846153846156,
+    0.9230769230769231
+   ],
+   "diff@5": [
+    0.23076923076923078,
+    -0.07692307692307693,
+    0.5384615384615384
+   ],
+   "chance@5": 0.23920152317802265,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 79.0,
+   "median_chunk0_rank_plain": 72.0,
+   "median_n_chunks": 80.0
+  },
+  "Third Party Beneficiary": {
+   "n": 6,
+   "orig@5": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "plain@5": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "diff@5": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "chance@5": 0.12336400262843651,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 120.0,
+   "median_chunk0_rank_plain": 84.5,
+   "median_n_chunks": 127.0
+  },
+  "Volume Restriction": {
+   "n": 13,
+   "orig@5": [
+    0.3076923076923077,
+    0.07692307692307693,
+    0.5384615384615384
+   ],
+   "plain@5": [
+    0.5384615384615384,
+    0.3076923076923077,
+    0.7692307692307693
+   ],
+   "diff@5": [
+    0.23076923076923078,
+    0.0,
+    0.46153846153846156
+   ],
+   "chance@5": 0.1899822708600394,
+   "frac_rel_chunk0": 0.07692307692307693,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 79.0,
+   "median_chunk0_rank_plain": 59.0,
+   "median_n_chunks": 80.0
+  },
+  "Most Favored Nation": {
+   "n": 7,
+   "orig@5": [
+    0.5714285714285714,
+    0.14285714285714285,
+    0.8571428571428571
+   ],
+   "plain@5": [
+    0.42857142857142855,
+    0.14285714285714285,
+    0.8571428571428571
+   ],
+   "diff@5": [
+    -0.14285714285714285,
+    -0.42857142857142855,
+    0.0
+   ],
+   "chance@5": 0.21185673291177012,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 58.0,
+   "median_chunk0_rank_plain": 58.0,
+   "median_n_chunks": 58.0
+  },
+  "Source Code Escrow": {
+   "n": 4,
+   "orig@5": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "plain@5": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "diff@5": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "chance@5": 0.4672345156808751,
+   "frac_rel_chunk0": 0.25,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 65.5,
+   "median_chunk0_rank_plain": 63.0,
+   "median_n_chunks": 80.0
+  },
+  "Non-Disparagement": {
+   "n": 10,
+   "orig@5": [
+    0.5,
+    0.2,
+    0.8
+   ],
+   "plain@5": [
+    0.8,
+    0.5,
+    1.0
+   ],
+   "diff@5": [
+    0.3,
+    0.0,
+    0.6
+   ],
+   "chance@5": 0.1750465566213218,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 57.5,
+   "median_chunk0_rank_plain": 45.0,
+   "median_n_chunks": 64.5
+  },
+  "Joint Ip Ownership": {
+   "n": 9,
+   "orig@5": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "plain@5": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "diff@5": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "chance@5": 0.13681549232187223,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 109.0,
+   "median_chunk0_rank_plain": 45.0,
+   "median_n_chunks": 136.0
+  },
+  "Affiliate License-Licensor": {
+   "n": 4,
+   "orig@5": [
+    0.25,
+    0.0,
+    0.75
+   ],
+   "plain@5": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "diff@5": [
+    0.75,
+    0.25,
+    1.0
+   ],
+   "chance@5": 0.2855987011263811,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 105.5,
+   "median_chunk0_rank_plain": 64.0,
+   "median_n_chunks": 136.5
+  },
+  "Unlimited/All-You-Can-Eat-License": {
+   "n": 3,
+   "orig@5": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "plain@5": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "diff@5": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "chance@5": 0.2928185469271854,
+   "frac_rel_chunk0": 0.3333333333333333,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 58.0,
+   "median_chunk0_rank_plain": 21.0,
+   "median_n_chunks": 58.0
+  },
+  "Price Restrictions": {
+   "n": 4,
+   "orig@5": [
+    0.5,
+    0.0,
+    1.0
+   ],
+   "plain@5": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "diff@5": [
+    0.5,
+    0.0,
+    1.0
+   ],
+   "chance@5": 0.38030283059643843,
+   "frac_rel_chunk0": 0.0,
+   "frac_only_chunk0": 0.0,
+   "median_chunk0_rank_orig": 36.5,
+   "median_chunk0_rank_plain": 30.0,
+   "median_n_chunks": 36.5
+  }
+ },
+ "global_winner": "plain",
+ "choice": {
+  "Document Name": "plain",
+  "Parties": "plain",
+  "Effective Date": "plain",
+  "Expiration Date": "plain",
+  "Governing Law": "orig",
+  "Change Of Control": "plain",
+  "Anti-Assignment": "plain",
+  "License Grant": "plain",
+  "Audit Rights": "plain",
+  "Uncapped Liability": "plain",
+  "Cap On Liability": "plain",
+  "Warranty Duration": "plain",
+  "Agreement Date": "plain",
+  "Renewal Term": "plain",
+  "Revenue/Profit Sharing": "plain",
+  "Insurance": "plain",
+  "Exclusivity": "plain",
+  "Ip Ownership Assignment": "plain",
+  "Non-Transferable License": "plain",
+  "Affiliate License-Licensee": "plain",
+  "Irrevocable Or Perpetual License": "plain",
+  "Non-Compete": "plain",
+  "No-Solicit Of Customers": "plain",
+  "No-Solicit Of Employees": "plain",
+  "Termination For Convenience": "plain",
+  "Rofr/Rofo/Rofn": "plain",
+  "Minimum Commitment": "plain",
+  "Post-Termination Services": "plain",
+  "Liquidated Damages": "plain",
+  "Covenant Not To Sue": "plain",
+  "Notice Period To Terminate Renewal": "plain",
+  "Competitive Restriction Exception": "plain",
+  "Third Party Beneficiary": "plain",
+  "Volume Restriction": "plain",
+  "Most Favored Nation": "plain",
+  "Source Code Escrow": "plain",
+  "Non-Disparagement": "plain",
+  "Joint Ip Ownership": "plain",
+  "Affiliate License-Licensor": "plain",
+  "Unlimited/All-You-Can-Eat-License": "plain",
+  "Price Restrictions": "plain"
+ },
+ "chosen_mix_dev": {
+  "1": [
+   0.4964336661911555,
+   0.47278765184677324,
+   0.5221253419147225
+  ],
+  "5": [
+   0.7296718972895863,
+   0.7061245873910229,
+   0.7533701444870351
+  ],
+  "10": [
+   0.8245363766048502,
+   0.8004479878572877,
+   0.8489713368497447
+  ]
+ },
+ "position_other_clauses": {
+  "orig": {
+   "only_chunk0": [
+    47,
+    [
+     0.06382978723404255,
+     0.0,
+     0.14893617021276595
+    ]
+   ],
+   "elsewhere": [
+    1063,
+    [
+     0.7591721542803387,
+     0.7337723424270931,
+     0.7836312323612418
+    ]
+   ]
+  },
+  "plain": {
+   "only_chunk0": [
+    47,
+    [
+     0.3404255319148936,
+     0.2127659574468085,
+     0.48936170212765956
+    ]
+   ],
+   "elsewhere": [
+    1063,
+    [
+     0.8617121354656632,
+     0.8400752587017873,
+     0.8805503292568202
+    ]
+   ]
+  }
+ },
+ "chunk0_rank_pct_when_irrelevant": {
+  "orig": {
+   "n": 3805,
+   "mean_pct": [
+    0.8234398719776643,
+    0.8165846134609315,
+    0.8300910221179886
+   ]
+  },
+  "plain": {
+   "n": 3805,
+   "mean_pct": [
+    0.6632576778637138,
+    0.6548218759817636,
+    0.6716235318313771
+   ]
+  }
+ }
+}

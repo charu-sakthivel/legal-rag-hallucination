@@ -1,0 +1,15 @@
+{
+ "exact_in": 500,
+ "exact_label": 500,
+ "edit_in": 452,
+ "other_in": 0,
+ "other_n": 500,
+ "n": 500,
+ "edit_fail_short": 37,
+ "cross_clause_overlap": 0.008681768286598144,
+ "cross_clause_n": 20042,
+ "exact_in_rate": 1.0,
+ "exact_label_rate": 1.0,
+ "edit_in_rate": 0.904,
+ "other_in_rate": 0.0
+}

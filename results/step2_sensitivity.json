@@ -1,0 +1,41 @@
+{
+ "all clause types": {
+  "pre_fixed": {
+   "wrong": 111,
+   "correct": 186,
+   "fabricated": 8,
+   "missed": 1,
+   "invalid": 2
+  },
+  "alternative": {
+   "wrong": 103,
+   "correct": 194,
+   "fabricated": 8,
+   "missed": 1,
+   "invalid": 2
+  },
+  "changed_by_clause": {
+   "Affiliate License-Licensee": 1,
+   "Agreement Date": 3,
+   "Anti-Assignment": 1,
+   "Non-Disparagement": 1,
+   "Parties": 2
+  }
+ },
+ "short-label types": {
+  "pre_fixed": {
+   "wrong": 23,
+   "correct": 20,
+   "fabricated": 5
+  },
+  "alternative": {
+   "wrong": 18,
+   "correct": 25,
+   "fabricated": 5
+  },
+  "changed_by_clause": {
+   "Agreement Date": 3,
+   "Parties": 2
+  }
+ }
+}

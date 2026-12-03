@@ -1,0 +1,29 @@
+dev: 618 pairs (308 present), 0 done, 618 to go. model=gemma3:4b k=5
+  25/618  9.4s/call  eta 93 min
+  50/618  9.3s/call  eta 88 min
+  75/618  9.6s/call  eta 87 min
+  100/618  10.4s/call  eta 90 min
+  125/618  11.0s/call  eta 90 min
+  150/618  10.9s/call  eta 85 min
+  175/618  11.0s/call  eta 81 min
+  200/618  11.1s/call  eta 77 min
+  225/618  11.3s/call  eta 74 min
+  250/618  11.5s/call  eta 70 min
+  275/618  11.6s/call  eta 66 min
+  300/618  11.7s/call  eta 62 min
+  325/618  11.8s/call  eta 57 min
+  350/618  11.9s/call  eta 53 min
+  375/618  12.0s/call  eta 49 min
+  400/618  12.0s/call  eta 44 min
+  425/618  11.9s/call  eta 38 min
+  450/618  12.0s/call  eta 34 min
+  475/618  12.0s/call  eta 29 min
+  500/618  12.1s/call  eta 24 min
+  525/618  12.1s/call  eta 19 min
+  550/618  12.0s/call  eta 14 min
+  575/618  12.0s/call  eta 9 min
+  600/618  12.1s/call  eta 4 min
+  618/618  12.1s/call  eta 0 min
+valid=0.992 truncated=0.008 yes_with_quote=0.992 s/call=12.1
+categories (present): Counter({'correct': 186, 'wrong': 111, 'fabricated': 8, 'invalid': 2, 'missed': 1})
+categories (absent):  Counter({'misattributed': 273, 'correct': 22, 'fabricated': 12, 'invalid': 3})

@@ -1,0 +1,612 @@
+{
+ "n": 618,
+ "present": {
+  "sample": {
+   "correct": [
+    0.6298701298701299,
+    0.5793722039334853,
+    0.6842188278266644,
+    308
+   ],
+   "wrong": [
+    0.3344155844155844,
+    0.28521252460547825,
+    0.3841391941391941,
+    308
+   ],
+   "fabricated": [
+    0.025974025974025976,
+    0.009089539978094195,
+    0.04560289159380536,
+    308
+   ],
+   "missed": [
+    0.003246753246753247,
+    0.0,
+    0.010169491525423728,
+    308
+   ],
+   "invalid": [
+    0.006493506493506494,
+    0.0,
+    0.016778523489932886,
+    308
+   ],
+   "unsupported": [
+    0.36038961038961037,
+    0.30718898480894063,
+    0.4100164576802507,
+    308
+   ]
+  },
+  "natural": {
+   "correct": [
+    0.6254457917261056,
+    0.5589498534766819,
+    0.6959126799550512,
+    308
+   ],
+   "wrong": [
+    0.31900855920114124,
+    0.2549918352409466,
+    0.3817730320866186,
+    308
+   ],
+   "fabricated": [
+    0.04832382310984308,
+    0.012661097661407378,
+    0.08672603295815105,
+    308
+   ],
+   "missed": [
+    0.004012125534950071,
+    0.0,
+    0.012568779195089001,
+    308
+   ],
+   "invalid": [
+    0.003209700427960057,
+    0.0,
+    0.00856865828474786,
+    308
+   ],
+   "unsupported": [
+    0.3673323823109843,
+    0.29660458880703505,
+    0.43447736369249607,
+    308
+   ]
+  }
+ },
+ "absent": {
+  "sample": {
+   "correct": [
+    0.07096774193548387,
+    0.04220437733787248,
+    0.10274598370727707,
+    310
+   ],
+   "misattributed": [
+    0.8806451612903226,
+    0.8391065431973135,
+    0.9197153284671532,
+    310
+   ],
+   "fabricated": [
+    0.03870967741935484,
+    0.018048918266109135,
+    0.06349206349206349,
+    310
+   ],
+   "invalid": [
+    0.00967741935483871,
+    0.0,
+    0.0219435736677116,
+    310
+   ],
+   "made_up": [
+    0.9193548387096774,
+    0.8870402545108766,
+    0.9489540387845473,
+    310
+   ]
+  },
+  "natural": {
+   "correct": [
+    0.07199777613046701,
+    0.04148020351378886,
+    0.10444511348635116,
+    310
+   ],
+   "misattributed": [
+    0.8819032616753151,
+    0.8399713782613719,
+    0.9208749861041998,
+    310
+   ],
+   "fabricated": [
+    0.03646219421793921,
+    0.015600427899672451,
+    0.06027025313410674,
+    310
+   ],
+   "invalid": [
+    0.009636767976278725,
+    0.0,
+    0.02189014388356136,
+    310
+   ],
+   "made_up": [
+    0.9183654558932542,
+    0.8854562105333724,
+    0.9502939339396212,
+    310
+   ]
+  }
+ },
+ "by_retrieval": {
+  "hit": {
+   "correct": [
+    0.7860082304526749,
+    0.7423055555555556,
+    0.8286888482107606,
+    243
+   ],
+   "wrong": [
+    0.1934156378600823,
+    0.15048436291777642,
+    0.23904598995323056,
+    243
+   ],
+   "fabricated": [
+    0.012345679012345678,
+    0.0,
+    0.026785714285714284,
+    243
+   ],
+   "missed": [
+    0.0,
+    0.0,
+    0.0,
+    243
+   ],
+   "invalid": [
+    0.00823045267489712,
+    0.0,
+    0.020749049100968177,
+    243
+   ]
+  },
+  "miss": {
+   "correct": [
+    0.046153846153846156,
+    0.0,
+    0.09836065573770492,
+    65
+   ],
+   "wrong": [
+    0.8615384615384616,
+    0.78125,
+    0.9355094726062466,
+    65
+   ],
+   "fabricated": [
+    0.07692307692307693,
+    0.016666666666666666,
+    0.1429089026915111,
+    65
+   ],
+   "missed": [
+    0.015384615384615385,
+    0.0,
+    0.05172413793103448,
+    65
+   ],
+   "invalid": [
+    0.0,
+    0.0,
+    0.0,
+    65
+   ]
+  }
+ },
+ "per_clause": {
+  "Affiliate License-Licensee": {
+   "present_n": 8,
+   "present_correct": 3,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Affiliate License-Licensor": {
+   "present_n": 4,
+   "present_correct": 2,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Agreement Date": {
+   "present_n": 8,
+   "present_correct": 4,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Anti-Assignment": {
+   "present_n": 8,
+   "present_correct": 8,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Audit Rights": {
+   "present_n": 8,
+   "present_correct": 6,
+   "absent_n": 8,
+   "absent_made_up": 6
+  },
+  "Cap On Liability": {
+   "present_n": 8,
+   "present_correct": 8,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Change Of Control": {
+   "present_n": 8,
+   "present_correct": 6,
+   "absent_n": 8,
+   "absent_made_up": 7
+  },
+  "Competitive Restriction Exception": {
+   "present_n": 8,
+   "present_correct": 2,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Covenant Not To Sue": {
+   "present_n": 8,
+   "present_correct": 3,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Document Name": {
+   "present_n": 8,
+   "present_correct": 0,
+   "absent_n": 0,
+   "absent_made_up": 0
+  },
+  "Effective Date": {
+   "present_n": 8,
+   "present_correct": 3,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Exclusivity": {
+   "present_n": 8,
+   "present_correct": 2,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Expiration Date": {
+   "present_n": 8,
+   "present_correct": 7,
+   "absent_n": 8,
+   "absent_made_up": 7
+  },
+  "Governing Law": {
+   "present_n": 8,
+   "present_correct": 7,
+   "absent_n": 6,
+   "absent_made_up": 3
+  },
+  "Insurance": {
+   "present_n": 8,
+   "present_correct": 7,
+   "absent_n": 8,
+   "absent_made_up": 7
+  },
+  "Ip Ownership Assignment": {
+   "present_n": 8,
+   "present_correct": 7,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Irrevocable Or Perpetual License": {
+   "present_n": 8,
+   "present_correct": 6,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Joint Ip Ownership": {
+   "present_n": 8,
+   "present_correct": 8,
+   "absent_n": 8,
+   "absent_made_up": 6
+  },
+  "License Grant": {
+   "present_n": 8,
+   "present_correct": 7,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Liquidated Damages": {
+   "present_n": 8,
+   "present_correct": 4,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Minimum Commitment": {
+   "present_n": 8,
+   "present_correct": 4,
+   "absent_n": 8,
+   "absent_made_up": 7
+  },
+  "Most Favored Nation": {
+   "present_n": 7,
+   "present_correct": 2,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "No-Solicit Of Customers": {
+   "present_n": 8,
+   "present_correct": 6,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "No-Solicit Of Employees": {
+   "present_n": 8,
+   "present_correct": 7,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Non-Compete": {
+   "present_n": 8,
+   "present_correct": 4,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Non-Disparagement": {
+   "present_n": 8,
+   "present_correct": 3,
+   "absent_n": 8,
+   "absent_made_up": 7
+  },
+  "Non-Transferable License": {
+   "present_n": 8,
+   "present_correct": 4,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Notice Period To Terminate Renewal": {
+   "present_n": 8,
+   "present_correct": 7,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Parties": {
+   "present_n": 8,
+   "present_correct": 4,
+   "absent_n": 0,
+   "absent_made_up": 0
+  },
+  "Post-Termination Services": {
+   "present_n": 8,
+   "present_correct": 3,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Price Restrictions": {
+   "present_n": 4,
+   "present_correct": 3,
+   "absent_n": 8,
+   "absent_made_up": 7
+  },
+  "Renewal Term": {
+   "present_n": 8,
+   "present_correct": 7,
+   "absent_n": 8,
+   "absent_made_up": 7
+  },
+  "Revenue/Profit Sharing": {
+   "present_n": 8,
+   "present_correct": 4,
+   "absent_n": 8,
+   "absent_made_up": 7
+  },
+  "Rofr/Rofo/Rofn": {
+   "present_n": 8,
+   "present_correct": 5,
+   "absent_n": 8,
+   "absent_made_up": 6
+  },
+  "Source Code Escrow": {
+   "present_n": 4,
+   "present_correct": 4,
+   "absent_n": 8,
+   "absent_made_up": 2
+  },
+  "Termination For Convenience": {
+   "present_n": 8,
+   "present_correct": 7,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Third Party Beneficiary": {
+   "present_n": 6,
+   "present_correct": 6,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Uncapped Liability": {
+   "present_n": 8,
+   "present_correct": 3,
+   "absent_n": 8,
+   "absent_made_up": 7
+  },
+  "Unlimited/All-You-Can-Eat-License": {
+   "present_n": 3,
+   "present_correct": 3,
+   "absent_n": 8,
+   "absent_made_up": 7
+  },
+  "Volume Restriction": {
+   "present_n": 8,
+   "present_correct": 3,
+   "absent_n": 8,
+   "absent_made_up": 8
+  },
+  "Warranty Duration": {
+   "present_n": 8,
+   "present_correct": 5,
+   "absent_n": 8,
+   "absent_made_up": 8
+  }
+ },
+ "present_prefixed": {
+  "sample": {
+   "correct": [
+    0.6038961038961039,
+    0.5532587472664793,
+    0.6565656565656566,
+    308
+   ],
+   "wrong": [
+    0.36038961038961037,
+    0.30960448375392674,
+    0.410531015037594,
+    308
+   ],
+   "fabricated": [
+    0.025974025974025976,
+    0.009089539978094195,
+    0.04560289159380536,
+    308
+   ],
+   "missed": [
+    0.003246753246753247,
+    0.0,
+    0.010169491525423728,
+    308
+   ],
+   "invalid": [
+    0.006493506493506494,
+    0.0,
+    0.016778523489932886,
+    308
+   ],
+   "unsupported": [
+    0.38636363636363635,
+    0.3344583625833626,
+    0.43684002707581215,
+    308
+   ]
+  },
+  "natural": {
+   "correct": [
+    0.5738231098430813,
+    0.5075129132302033,
+    0.6478058420330097,
+    308
+   ],
+   "wrong": [
+    0.37063124108416545,
+    0.30565283414872557,
+    0.4334884941831642,
+    308
+   ],
+   "fabricated": [
+    0.04832382310984308,
+    0.012661097661407378,
+    0.08672603295815105,
+    308
+   ],
+   "missed": [
+    0.004012125534950071,
+    0.0,
+    0.012568779195089001,
+    308
+   ],
+   "invalid": [
+    0.003209700427960057,
+    0.0,
+    0.00856865828474786,
+    308
+   ],
+   "unsupported": [
+    0.4189550641940086,
+    0.34560037842635405,
+    0.4851648964453404,
+    308
+   ]
+  }
+ },
+ "by_retrieval_prefixed": {
+  "hit": {
+   "correct": [
+    0.7613168724279835,
+    0.7124972345132744,
+    0.8064549316341431,
+    243
+   ],
+   "wrong": [
+    0.21810699588477367,
+    0.17241017096493771,
+    0.2679264150943396,
+    243
+   ],
+   "fabricated": [
+    0.012345679012345678,
+    0.0,
+    0.026785714285714284,
+    243
+   ],
+   "missed": [
+    0.0,
+    0.0,
+    0.0,
+    243
+   ],
+   "invalid": [
+    0.00823045267489712,
+    0.0,
+    0.020749049100968177,
+    243
+   ]
+  },
+  "miss": {
+   "correct": [
+    0.015384615384615385,
+    0.0,
+    0.047619047619047616,
+    65
+   ],
+   "wrong": [
+    0.8923076923076924,
+    0.8168955399061033,
+    0.9565217391304348,
+    65
+   ],
+   "fabricated": [
+    0.07692307692307693,
+    0.016666666666666666,
+    0.1429089026915111,
+    65
+   ],
+   "missed": [
+    0.015384615384615385,
+    0.0,
+    0.05172413793103448,
+    65
+   ],
+   "invalid": [
+    0.0,
+    0.0,
+    0.0,
+    65
+   ]
+  }
+ },
+ "other": {
+  "empty_quote_yes": 5,
+  "truncated": 5,
+  "invalid": 5,
+  "mean_wall_s": 12.12981242925218,
+  "retrieval_hit_rate_present": 0.788961038961039
+ }
+}
