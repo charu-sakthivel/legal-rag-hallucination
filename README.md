@@ -10,12 +10,13 @@ A small RAG system over commercial contracts. It uses EmbeddingGemma for retriev
 2. **Answers:** how often does gemma3:4b give answers the contract does not support, especially when the clause does **not** exist in the contract?
 3. **Detection:** can a simple detector flag likely made-up answers before the user sees them?
 
-**Short answer:**
-- When the clause is absent, the model almost always says it exists: 91% made-up on test. Usually it points to some other real clause in the contract rather than inventing text.
-- When the clause is present, 63% of answers are correct. About half of the wrong answers come from retrieval misses (54 of 97 on test). When retrieval misses the labeled clause, the answer is wrong 84% of the time (54 of 64).
-- A logistic-regression detector on seven cheap signals separates good from bad answers with AUROC 0.82 on both dev and test. Its fixed threshold flagged more good answers on test (14%) than the 10% target chosen on dev.
+**Short answer** (test split, 608 questions from 102 contracts):
+- **Clause missing:** the model made up an answer 91% of the time. In 86% it quoted a real clause that was not the one asked for, and in 5% it invented text.
+- **Clause present:** 63% of answers were correct. About half of the wrong answers came from retrieval misses (54 of 97). When retrieval missed the clause, 84% were wrong (54 of 64).
+- **Detector:** a logistic-regression detector on seven cheap signals caught 61% of made-up answers, and 89% of its flags were real errors (AUROC 0.82 on both dev and test).
+- **False flags:** the detector also flagged 14% of good test answers, above the 10% target set on dev.
 
-Every step, decision and dev result is logged in [RESULTS.md](RESULTS.md).
+Every step, decision and dev result, plus full tables, confidence intervals and methods, is in [RESULTS.md](RESULTS.md).
 
 ## Data
 
